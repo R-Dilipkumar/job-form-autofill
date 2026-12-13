@@ -10,3 +10,6 @@ __pycache__/
 
 # your own answers (personal data, never committed)
 private/
+
+# Local planning notes
+PLAN.md
